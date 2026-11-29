@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#101827">
+<link rel="manifest" href="manifest.json">
+<title>Circle Swipe Keyboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">◉ <span>Circle Swipe</span></div>
+  <button id="clearAll" class="small">Clear</button>
+</header>
+<main>
+  <p class="hint">Tap letters or swipe across them to type.</p>
+  <textarea id="output" placeholder="Your text appears here…" spellcheck="false"></textarea>
+  <div class="suggestions" id="suggestions">
+    <button class="suggestion" data-word="">Suggestions</button>
+  </div>
+  <section class="keyboard" aria-label="Circular alphabet keyboard">
+    <div class="circle" id="circle"></div>
+    <div class="center">
+      <div class="center-title">A–Z</div>
+      <div class="center-sub" id="status">Ready</div>
+    </div>
+  </section>
+  <div class="controls">
+    <button id="shift" class="control">⇧</button>
+    <button id="space" class="control space">Space</button>
+    <button id="backspace" class="control">⌫</button>
+    <button id="enter" class="control">↵</button>
+  </div>
+  <p class="footnote">Offline web keyboard • Works inside this page. It does not replace Android’s system keyboard.</p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
